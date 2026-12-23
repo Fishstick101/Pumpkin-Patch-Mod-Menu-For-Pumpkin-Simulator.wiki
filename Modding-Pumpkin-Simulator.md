@@ -7,7 +7,6 @@ These notes come from building **Pumpkin Patch Mod Menu**, a UE4SS Lua mod for P
 - **GitHub:** https://github.com/Fishstick101/Pumpkin-Patch-Mod-Menu-For-Pumpkin-Simulator
 - **itch.io:** https://fishstick101.itch.io/pumpkin-patch-mod-menu-for-pumpkin-simulator
 - **Nexus Mods:** Coming soon (pending game page approval)
-- **Thunderstore:** Coming soon (game support requested for mod manager installs)
 
 ## Setup
 
